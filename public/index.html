@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎧 No Te Sumes al Bullying - Podcasts Educativos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="emoji">🎧</span>
+                <h1>No Te Sumes al Bullying</h1>
+            </div>
+            <p class="subtitle">Escucha, aprende y previene el bullying</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Sección de Bienvenida -->
+            <section id="welcome" class="section active">
+                <div class="welcome-box">
+                    <h2>¡Bienvenido! 👋</h2>
+                    <p>Aquí encontrarás podcasts educativos sobre bullying, cómo prevenirlo y qué hacer si lo presencias.</p>
+                    <button class="btn btn-primary" onclick="goToPodcasts()">Ver Podcasts</button>
+                </div>
+            </section>
+
+            <!-- Sección de Podcasts -->
+            <section id="podcasts" class="section">
+                <h2>📻 Episodios Disponibles</h2>
+                <div id="podcast-list" class="podcast-grid">
+                    <!-- Los podcasts se cargarán aquí dinámicamente -->
+                    <div class="loading">Cargando podcasts...</div>
+                </div>
+            </section>
+
+            <!-- Reproductor de Podcasts -->
+            <section id="player" class="section">
+                <div class="player-container">
+                    <button class="btn-close" onclick="closePlayer()">✕</button>
+                    <div class="player-info">
+                        <h3 id="player-title">Selecciona un podcast</h3>
+                        <p id="player-description">Los detalles aparecerán aquí</p>
+                    </div>
+                    <audio id="audio-player" controls>
+                        <source src="" type="audio/mpeg">
+                        Tu navegador no soporta audio HTML5
+                    </audio>
+                    <div class="player-controls">
+                        <button class="btn btn-secondary" onclick="playPrevious()">⏮️ Anterior</button>
+                        <button class="btn btn-secondary" onclick="playNext()">Siguiente ⏭️</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Plataforma educativa contra el bullying © 2024</p>
+            <p class="small-text">Juntos podemos crear un ambiente seguro y respetuoso</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jsQR/1.4.0/jsQR.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

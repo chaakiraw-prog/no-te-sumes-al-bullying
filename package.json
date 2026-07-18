@@ -1,0 +1,22 @@
+{
+  "name": "no-te-sumes-al-bullying",
+  "version": "1.0.0",
+  "description": "Plataforma de podcasts sobre bullying para estudiantes",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "keywords": ["podcast", "bullying", "educacion"],
+  "author": "chaakiraw-prog",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
